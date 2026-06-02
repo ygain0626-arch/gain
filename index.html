@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>가인이의 방에 온 걸 환영해! 🍀</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Cute and Modern Korean Styling -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nanum+Pen+Script&family=Gowun+Dodum&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Gowun Dodum', sans-serif;
+            background-color: #fffdf0; /* 더 밝고 포근한 연노랑 바탕 */
+        }
+        .cute-font {
+            font-family: 'Gaegu', sans-serif;
+        }
+        .handwrite-font {
+            font-family: 'Nanum Pen Script', cursive;
+        }
+        /* 귀여운 아웃라인 입체 디자인 (뉴브루탈리즘 스타일) */
+        .cute-shadow {
+            box-shadow: 4px 4px 0px 0px #1e1b4b;
+        }
+        .cute-shadow-sm {
+            box-shadow: 2px 2px 0px 0px #1e1b4b;
+        }
+        .cute-shadow-lg {
+            box-shadow: 6px 6px 0px 0px #1e1b4b;
+        }
+        /* 둥글둥글 귀여운 스크롤바 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fffdf0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ffcf7d;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased overflow-x-hidden selection:bg-rose-200">
+
+    <!-- 상단 내비게이션 바 -->
+    <nav class="sticky top-0 z-50 bg-[#fffdf0]/90 backdrop-blur-md border-b-4 border-indigo-950 px-4 py-3">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <a href="#" class="cute-font text-2xl font-bold text-indigo-950 flex items-center gap-2 hover:scale-105 transition-transform">
+                <span>🍀</span> GAIN'S HOME
+            </a>
+            <div class="flex gap-4 cute-font text-lg font-bold">
+                <a href="#about" class="hover:text-amber-500 transition-colors">프로필</a>
+                <a href="#balance" class="hover:text-pink-500 transition-colors">밸런스게임</a>
+                <a href="#gallery" class="hover:text-emerald-500 transition-colors">모먼트</a>
+                <a href="#guestbook" class="hover:text-purple-500 transition-colors">방명록</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 (Welcome!) -->
+    <header class="relative overflow-hidden py-20 px-4 bg-gradient-to-b from-amber-100 via-rose-100 to-[#fffdf0] border-b-4 border-indigo-950">
+        <!-- 배경 장식 이모지 -->
+        <div class="absolute top-10 left-10 text-4xl animate-bounce">🎈</div>
+        <div class="absolute bottom-10 right-10 text-4xl animate-bounce" style="animation-delay: 1s">✨</div>
+        <div class="absolute top-1/2 right-1/4 text-3xl opacity-30 select-none">🏫</div>
+        <div class="absolute bottom-1/3 left-1/5 text-3xl opacity-30 select-none">✏️</div>
+
+        <div class="max-w-3xl mx-auto text-center relative z-10">
+            <!-- 프로필 프레임 -->
+            <div class="inline-block relative">
+                <div class="w-32 h-32 rounded-full bg-white border-4 border-indigo-950 flex items-center justify-center text-6xl cute-shadow-lg mx-auto overflow-hidden">
+                    👩‍🏫
+                </div>
+                <span class="absolute bottom-1 right-2 bg-yellow-300 border-2 border-indigo-950 text-xs font-black px-2.5 py-0.5 rounded-full cute-shadow-sm cute-font">GAIN</span>
+            </div>
+
+            <h1 class="cute-font text-4xl md:text-5xl font-extrabold text-indigo-950 mt-6 mb-2">
+                안녕! 나는 <span class="bg-amber-300 px-2 rounded-lg inline-block transform -rotate-2">양가인</span>이야! ✨
+            </h1>
+            <p class="text-lg md:text-xl text-slate-700 font-medium mt-3 leading-relaxed">
+                초등교육학과 대학생 가인이의 포근하고 상큼한 일상에 놀러온 걸 환영해! 💕
+            </p>
+
+            <div class="mt-8 flex justify-center gap-3">
+                <a href="#balance" class="bg-pink-400 hover:bg-pink-500 text-white font-bold px-6 py-3 rounded-full border-2 border-indigo-950 cute-shadow transition-all hover:-translate-y-1">
+                    🎯 가인이 취향 맞추기
+                </a>
+                <a href="#guestbook" class="bg-amber-300 hover:bg-amber-400 text-indigo-950 font-bold px-6 py-3 rounded-full border-2 border-indigo-950 cute-shadow transition-all hover:-translate-y-1">
+                    💬 한줄 방명록 쓰기!
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 가인 탐구 생활 (About Me) -->
+    <section id="about" class="py-16 px-4 max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+            <span class="bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1 rounded-full border border-indigo-300 cute-font">WHO AM I?</span>
+            <h2 class="cute-font text-3xl font-black text-indigo-950 mt-2">나를 소개해줄게! 🔍</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- 카드 1: 기본 정보 (초등교육학과 / ISFJ) -->
+            <div class="bg-yellow-50 border-4 border-indigo-950 p-6 rounded-2xl cute-shadow transition-transform hover:scale-[1.02]">
+                <div class="text-3xl mb-3">🏫</div>
+                <h3 class="cute-font text-xl font-bold text-indigo-950 mb-2">미래의 교사 가인이</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    초등학교 선생님을 꿈꾸는 다정다감하고 믿음직한 예비 교사 양가인이야! 계획을 차근차근 세우는 걸 좋아하고 다 함께 행복한 시간을 만들어가길 바라. 🎒🍀
+                </p>
+                <div class="mt-4 pt-4 border-t-2 border-indigo-950/10 text-xs space-y-2 font-semibold text-slate-700">
+                    <div>🏫 전공: 초등교육학과 ✏️</div>
+                    <div>🌟 MBTI: ISFJ (성실하고 포근한 수호자!)</div>
+                    <div>🎂 생일: 쨍쨍한 여름날 </div>
+                </div>
+            </div>
+
+            <!-- 카드 2: 좋아하는 것들 (산책, 매운음식, 음악, 낮잠, 멍때리기) -->
+            <div class="bg-rose-50 border-4 border-indigo-950 p-6 rounded-2xl cute-shadow transition-transform hover:scale-[1.02]">
+                <div class="text-3xl mb-3">💖</div>
+                <h3 class="cute-font text-xl font-bold text-indigo-950 mb-2">가인이 최애 모음집</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    내가 살아갈 때 가장 든든하고 행복하게 만들어주는 소소하지만 알찬 힐링 요소들이야! 나와 통하는 걸 체크해 봐!
+                </p>
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-1 rounded-full border border-emerald-300">🌿 산책하기</span>
+                    <span class="bg-rose-100 text-rose-800 text-xs font-bold px-2.5 py-1 rounded-full border border-rose-300">🌶️ 매운 음식 먹기</span>
+                    <span class="bg-purple-100 text-purple-800 text-xs font-bold px-2.5 py-1 rounded-full border border-purple-300">🎧 음악 듣기</span>
+                    <span class="bg-yellow-100 text-yellow-800 text-xs font-bold px-2.5 py-1 rounded-full border border-yellow-300">😴 낮잠자기</span>
+                    <span class="bg-sky-100 text-sky-800 text-xs font-bold px-2.5 py-1 rounded-full border border-sky-300">😶 멍때리기</span>
+                </div>
+            </div>
+
+            <!-- 카드 3: 버킷리스트 (취미찾기, 갓생살기, 여행가기) -->
+            <div class="bg-emerald-50 border-4 border-indigo-950 p-6 rounded-2xl cute-shadow transition-transform hover:scale-[1.02]">
+                <div class="text-3xl mb-3">🎯</div>
+                <h3 class="cute-font text-xl font-bold text-indigo-950 mb-2">올해의 버킷리스트</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    올 한 해 동안 꼭 소소하게라도 실천하고 채워나가고 싶어 하는 나만의 3대 목표 리스트야!
+                </p>
+                <ul class="mt-4 space-y-2 text-xs font-bold text-slate-700">
+                    <li class="flex items-center gap-2">
+                        <span class="text-amber-500">🎨</span> 나만의 찐 취미 찾아 집중해보기!
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-amber-500">⏰</span> 미루지 않고 부지런하게 갓생 살기!
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span class="text-amber-500">✈️</span> 가슴 설레는 예쁜 장소로 여행가기!
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 밸런스 게임 섹션 (일주일 전 예약 필수형) -->
+    <section id="balance" class="bg-amber-100/40 py-16 px-4 border-t-4 border-b-4 border-indigo-950">
+        <div class="max-w-xl mx-auto">
+            <div class="text-center mb-8">
+                <span class="bg-pink-100 text-pink-800 text-xs font-bold px-3 py-1 rounded-full border border-pink-300 cute-font">MINI GAME</span>
+                <h2 class="cute-font text-3xl font-black text-indigo-950 mt-2">가인 취향 저격! 밸런스 게임 ⚖️</h2>
+                <p class="text-slate-600 text-sm mt-2">클릭해서 차분하고 계획적인 ISFJ 가인이의 실제 취향을 맞춰봐!</p>
+            </div>
+
+            <div class="space-y-6">
+                <!-- 질문 1 -->
+                <div class="bg-white border-4 border-indigo-950 p-6 rounded-2xl cute-shadow">
+                    <h3 class="cute-font text-lg font-bold text-center mb-4 text-indigo-950">Q1. 아침에 눈 떴을 때 가인의 상태는?</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button onclick="selectBalance(1, 'A')" id="btn-1-A" class="bg-amber-50 hover:bg-amber-100 border-2 border-indigo-950 p-4 rounded-xl font-bold transition-all text-sm cute-shadow-sm active:translate-y-0.5">
+                            "5분만 더..."<br>침대와 한몸형 😴
+                        </button>
+                        <button onclick="selectBalance(1, 'B')" id="btn-1-B" class="bg-pink-50 hover:bg-pink-100 border-2 border-indigo-950 p-4 rounded-xl font-bold transition-all text-sm cute-shadow-sm active:translate-y-0.5">
+                            "새로운 아침!"<br>벌떡 일어나는 갓생형 ⏰
+                        </button>
+                    </div>
+                    <div id="result-1" class="hidden mt-4 p-3 bg-indigo-50 border-2 border-indigo-950 rounded-xl text-center text-xs font-semibold text-indigo-900 transition-all">
+                    </div>
+                </div>
+
+                <!-- 질문 2 -->
+                <div class="bg-white border-4 border-indigo-950 p-6 rounded-2xl cute-shadow">
+                    <h3 class="cute-font text-lg font-bold text-center mb-4 text-indigo-950">Q2. 주말에 친구가 갑자기 "나올래?" 하면 가인이는?</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button onclick="selectBalance(2, 'A')" id="btn-2-A" class="bg-amber-50 hover:bg-amber-100 border-2 border-indigo-950 p-4 rounded-xl font-bold transition-all text-sm cute-shadow-sm active:translate-y-0.5">
+                            "완전 좋지! 당장 고!"<br>초스피드 즉흥 만남형 ⚡
+                        </button>
+                        <button onclick="selectBalance(2, 'B')" id="btn-2-B" class="bg-pink-50 hover:bg-pink-100 border-2 border-indigo-950 p-4 rounded-xl font-bold transition-all text-sm cute-shadow-sm active:translate-y-0.5">
+                            "미안해, 주말엔 일정이 있어!"<br>일주일 전 예약 필수형 🛌
+                        </button>
+                    </div>
+                    <div id="result-2" class="hidden mt-4 p-3 bg-indigo-50 border-2 border-indigo-950 rounded-xl text-center text-xs font-semibold text-indigo-900 transition-all">
+                    </div>
+                </div>
+
+                <!-- 질문 3 -->
+                <div class="bg-white border-4 border-indigo-950 p-6 rounded-2xl cute-shadow">
+                    <h3 class="cute-font text-lg font-bold text-center mb-4 text-indigo-950">Q3. 한 가지 음식을 하루 종일 먹어야 한다면?</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button onclick="selectBalance(3, 'A')" id="btn-3-A" class="bg-amber-50 hover:bg-amber-100 border-2 border-indigo-950 p-4 rounded-xl font-bold transition-all text-sm cute-shadow-sm active:translate-y-0.5">
+                            매콤하고 화끈해서<br>스트레스 풀리는 매운 음식! 🌶️
+                        </button>
+                        <button onclick="selectBalance(3, 'B')" id="btn-3-B" class="bg-pink-50 hover:bg-pink-100 border-2 border-indigo-950 p-4 rounded-xl font-bold transition-all text-sm cute-shadow-sm active:translate-y-0.5">
+                            속이 편안하고 든든한<br>삼삼하고 자극 없는 한식 🍚
+                        </button>
+                    </div>
+                    <div id="result-3" class="hidden mt-4 p-3 bg-indigo-50 border-2 border-indigo-950 rounded-xl text-center text-xs font-semibold text-indigo-900 transition-all">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 가인이의 일상 힐링 모먼트 (Gallery) -->
+    <section id="gallery" class="py-16 px-4 max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+            <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full border border-emerald-300 cute-font">DAILY LIFE</span>
+            <h2 class="cute-font text-3xl font-black text-indigo-950 mt-2">가인이의 소소한 힐링 일기 📸</h2>
+            <p class="text-slate-600 text-sm mt-2">내가 소중하게 생각하는 매콤달콤 평화로운 일상의 모습들이야!</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <!-- 갤러리 아이템 1 (산책하기) -->
+            <div class="bg-white border-4 border-indigo-950 rounded-2xl overflow-hidden cute-shadow group hover:-translate-y-1 transition-all">
+                <div class="h-48 bg-emerald-100 flex items-center justify-center text-5xl">
+                    🌿👟
+                </div>
+                <div class="p-4 border-t-4 border-indigo-950">
+                    <span class="text-xs font-bold text-emerald-600 bg-emerald-100 px-2 py-0.5 rounded">#초록산책</span>
+                    <h3 class="font-bold text-indigo-950 mt-2 text-sm">한적하고 예쁜 동네 산책하기</h3>
+                    <p class="text-xs text-slate-500 mt-1">예쁜 길을 하염없이 걷다 보면 머리가 맑아지고 하루가 기분 좋게 정리돼!</p>
+                </div>
+            </div>
+
+            <!-- 갤러리 아이템 2 (매운 음식) -->
+            <div class="bg-white border-4 border-indigo-950 rounded-2xl overflow-hidden cute-shadow group hover:-translate-y-1 transition-all">
+                <div class="h-48 bg-rose-100 flex items-center justify-center text-5xl">
+                    🌶️🔥
+                </div>
+                <div class="p-4 border-t-4 border-indigo-950">
+                    <span class="text-xs font-bold text-rose-600 bg-rose-100 px-2 py-0.5 rounded">#스트레스탈출</span>
+                    <h3 class="font-bold text-indigo-950 mt-2 text-sm">입안이 화끈해지는 매운 음식</h3>
+                    <p class="text-xs text-slate-500 mt-1">엽떡, 마라탕, 불닭 같은 화끈하게 중독적인 음식을 먹어줘야 진짜 행복해!</p>
+                </div>
+            </div>
+
+            <!-- 갤러리 아이템 3 (낮잠 및 멍때리기) -->
+            <div class="bg-white border-4 border-indigo-950 rounded-2xl overflow-hidden cute-shadow group hover:-translate-y-1 transition-all">
+                <div class="h-48 bg-amber-100 flex items-center justify-center text-5xl">
+                    😴☁️
+                </div>
+                <div class="p-4 border-t-4 border-indigo-950">
+                    <span class="text-xs font-bold text-amber-600 bg-amber-100 px-2 py-0.5 rounded">#휴식타임</span>
+                    <h3 class="font-bold text-indigo-950 mt-2 text-sm">폭신한 이불 속 낮잠과 멍때리기</h3>
+                    <p class="text-xs text-slate-500 mt-1">따뜻한 방 안에서 노래를 작게 틀어놓고 온전히 쉬어갈 때 충전되는 힐링 에너지!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 한 줄 방명록 (Guestbook) -->
+    <section id="guestbook" class="bg-rose-100/40 py-16 px-4 border-t-4 border-indigo-950">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="bg-purple-100 text-purple-800 text-xs font-bold px-3 py-1 rounded-full border border-purple-300 cute-font">GUESTBOOK</span>
+                <h2 class="cute-font text-3xl font-black text-indigo-950 mt-2">가인이에게 한 줄 흔적 남기기 💬</h2>
+                <p class="text-slate-600 text-sm mt-2">놀러 와서 남겨주는 너희들의 한마디 포스트잇이 나에겐 힘이 돼!</p>
+            </div>
+
+            <!-- 메시지 입력 폼 -->
+            <div class="bg-white border-4 border-indigo-950 p-6 rounded-2xl cute-shadow mb-12">
+                <form id="guestbookForm" onsubmit="addMessage(event)" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-indigo-950 mb-1">내 이름 또는 별명</label>
+                            <input type="text" id="visitorName" required placeholder="예쁜 닉네임" class="w-full border-2 border-indigo-950 p-2.5 rounded-xl font-medium focus:outline-none focus:ring-2 focus:ring-amber-400 bg-amber-50/30">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-indigo-950 mb-1">포스트잇 색상</label>
+                            <div class="flex gap-2 h-10 items-center">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="color" value="yellow" checked class="sr-only peer">
+                                    <div class="w-8 h-8 rounded-full bg-yellow-200 border-2 border-indigo-950 peer-checked:ring-4 peer-checked:ring-indigo-500"></div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="color" value="pink" class="sr-only peer">
+                                    <div class="w-8 h-8 rounded-full bg-pink-200 border-2 border-indigo-950 peer-checked:ring-4 peer-checked:ring-indigo-500"></div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="color" value="blue" class="sr-only peer">
+                                    <div class="w-8 h-8 rounded-full bg-blue-200 border-2 border-indigo-950 peer-checked:ring-4 peer-checked:ring-indigo-500"></div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="color" value="purple" class="sr-only peer">
+                                    <div class="w-8 h-8 rounded-full bg-purple-200 border-2 border-indigo-950 peer-checked:ring-4 peer-checked:ring-indigo-500"></div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-indigo-950 mb-1">하고 싶은 한마디!</label>
+                        <input type="text" id="visitorMessage" required placeholder="가인아 안녕! 밸런스 게임 다 맞췄지롱~ 🍀" class="w-full border-2 border-indigo-950 p-2.5 rounded-xl font-medium focus:outline-none focus:ring-2 focus:ring-amber-400 bg-amber-50/30">
+                    </div>
+                    <button type="submit" class="w-full bg-indigo-950 hover:bg-indigo-900 text-white font-bold py-3 rounded-xl border-2 border-indigo-950 cute-shadow-sm hover:translate-y-0.5 active:translate-y-1 transition-all">
+                        📌 방명록 포스트잇 딱! 붙이기
+                    </button>
+                </form>
+            </div>
+
+            <!-- 포스트잇 공간 -->
+            <div id="postsContainer" class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+                <!-- 동적으로 추가될 포스트잇 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="bg-indigo-950 text-amber-100 py-10 px-4 text-center border-t-4 border-indigo-950">
+        <div class="max-w-4xl mx-auto space-y-4">
+            <h3 class="cute-font text-2xl font-black">놀러 와줘서 고마워, 우리 더 친하게 지내자! 🍀</h3>
+            <p class="text-xs text-amber-200/60 font-semibold">© 2026 Yang Gain. All Rights Reserved. Designed for sweetness.</p>
+        </div>
+    </footer>
+
+    <!-- 자바스크립트 로직 -->
+    <script>
+        // 1. 가인이 취향에 완벽하게 일치시킨 밸런스 게임 데이터베이스
+        const gainAnswers = {
+            1: {
+                correct: 'A',
+                commentA: '정답! 🛌 아침잠이 꽤 많아서 이불의 포근한 유혹을 떨쳐내고 일어나기 힘든 편이야... 우리 아침잠 동지구만!',
+                commentB: '앗 아쉬워! ⏰ 성실한 성격이긴 해도 눈 뜨자마자 벌떡 일어나는 초인적인 갓생형은 나에겐 너무 어렵다구!'
+            },
+            2: {
+                correct: 'B',
+                commentB: '완전 정답! 대박 통했다! 🛌 난 마음 편하게 준비되고 정해진 일정을 선호하는 일주일 전 계획 예약 필수형이야!',
+                commentA: '엇! 갑자기 튀어나가서 노는 즉흥 번개라니... ⚡ ISFJ 성향인 나에겐 너무나 마음이 쿵쾅거리는 소리라구!'
+            },
+            3: {
+                correct: 'A',
+                commentA: '와 정답! 🥰 스트레스 해소에 매콤중독 음식만 한 게 없지! 내 최애 엽떡이랑 마라탕은 절대 못 참아!',
+                commentB: '하핫 건강하고 삼삼한 밥도 너무 좋지만, 역시 내 침샘을 자극하는 건 엽떡이나 불닭볶음면 같은 매콤함이지! 🌶️'
+            }
+        };
+
+        function selectBalance(questionId, choice) {
+            const resultBox = document.getElementById(`result-${questionId}`);
+            const btnA = document.getElementById(`btn-${questionId}-A`);
+            const btnB = document.getElementById(`btn-${questionId}-B`);
+
+            // 기존 스타일 제거 및 리셋
+            btnA.className = btnA.className.replace(' border-rose-500 ring-4 ring-rose-200', '');
+            btnB.className = btnB.className.replace(' border-rose-500 ring-4 ring-rose-200', '');
+
+            // 선택된 버튼 활성화 스타일
+            const selectedBtn = choice === 'A' ? btnA : btnB;
+            selectedBtn.className += ' border-rose-500 ring-4 ring-rose-200';
+
+            // 결과 박스 보이기
+            resultBox.classList.remove('hidden');
+
+            const info = gainAnswers[questionId];
+            if (choice === info.correct) {
+                resultBox.innerHTML = `💚 <span class="font-bold text-emerald-600">가인이와 완벽히 통했어!</span><br>${choice === 'A' ? info.commentA : info.commentB}`;
+                resultBox.className = "mt-4 p-3 bg-emerald-50 border-2 border-emerald-500 rounded-xl text-center text-xs font-semibold text-emerald-950";
+            } else {
+                resultBox.innerHTML = `💛 <span class="font-bold text-amber-600">가인이의 진짜 대답은?</span><br>${choice === 'A' ? info.commentA : info.commentB}`;
+                resultBox.className = "mt-4 p-3 bg-amber-50 border-2 border-amber-400 rounded-xl text-center text-xs font-semibold text-amber-950";
+            }
+        }
+
+        // 2. 방명록 로직 (로컬스토리지 연동하여 끄떡없는 유지력!)
+        const colorsClass = {
+            yellow: 'bg-yellow-100',
+            pink: 'bg-rose-100',
+            blue: 'bg-sky-100',
+            purple: 'bg-purple-100'
+        };
+
+        const initialPosts = [
+            { name: "지수", message: "초등교육과 갓생러 가인이 화이팅! 🍎 너무 사랑스러운 페이지다!", color: "yellow", date: "방금 전" },
+            { name: "민우", message: "밸런스게임 Q2 일주일 예약 보고 소름 돋았잖아 ㅋㅋㅋ 완전 너다!", color: "pink", date: "1시간 전" },
+            { name: "윤아", message: "가인아 다음 주에 약속 잡아서 산책하고 마라탕 수혈하러 가자 🌿🌶️", color: "blue", date: "어제" }
+        ];
+
+        // 데이터 셋업
+        let guestbookData = JSON.parse(localStorage.getItem('gain_guestbook_v2')) || initialPosts;
+
+        function renderPosts() {
+            const container = document.getElementById('postsContainer');
+            container.innerHTML = '';
+
+            guestbookData.forEach((post, index) => {
+                const bgClass = colorsClass[post.color] || 'bg-yellow-100';
+                // 포스트잇마다 개성 있게 살짝 삐뚤어지게 정렬
+                const rotations = ['rotate-1', '-rotate-1', 'rotate-2', '-rotate-2', 'rotate-3', '-rotate-3'];
+                const rotationClass = rotations[index % rotations.length];
+
+                const postHtml = `
+                    <div class="${bgClass} border-4 border-indigo-950 p-5 rounded-lg cute-shadow-sm transform ${rotationClass} relative group hover:scale-105 transition-all">
+                        <!-- 압정 핀 효과 -->
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 text-xl select-none">📌</div>
+                        
+                        <!-- 방명록 삭제용 x버튼 -->
+                        <button onclick="deletePost(${index})" class="absolute top-2 right-2 text-indigo-950 hover:text-red-600 font-bold text-sm opacity-0 group-hover:opacity-100 transition-opacity">
+                            ✕
+                        </button>
+
+                        <p class="handwrite-font text-2xl text-slate-900 mt-2 min-h-[60px] leading-snug">
+                            "${post.message}"
+                        </p>
+                        <div class="mt-4 pt-2 border-t-2 border-indigo-950/10 flex justify-between items-center text-[10px] font-black text-indigo-950/70">
+                            <span>From. ${post.name}</span>
+                            <span>${post.date}</span>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML += postHtml;
+            });
+        }
+
+        function addMessage(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById('visitorName');
+            const messageInput = document.getElementById('visitorMessage');
+            const selectedColor = document.querySelector('input[name="color"]:checked').value;
+
+            if (!nameInput.value.trim() || !messageInput.value.trim()) return;
+
+            const newPost = {
+                name: nameInput.value.trim(),
+                message: messageInput.value.trim(),
+                color: selectedColor,
+                date: "방금 전"
+            };
+
+            guestbookData.unshift(newPost);
+            localStorage.setItem('gain_guestbook_v2', JSON.stringify(guestbookData));
+
+            // 입력 상자 리셋
+            nameInput.value = '';
+            messageInput.value = '';
+
+            renderPosts();
+        }
+
+        function deletePost(index) {
+            guestbookData.splice(index, 1);
+            localStorage.setItem('gain_guestbook_v2', JSON.stringify(guestbookData));
+            renderPosts();
+        }
+
+        // 초기 구동 및 페이지 완성 시 포스트잇 로딩
+        window.onload = function() {
+            renderPosts();
+        };
+    </script>
+</body>
+</html>
